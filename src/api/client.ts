@@ -356,7 +356,7 @@ export function extractApiError(err: unknown): ApiErrorShape {
     ) {
       return {
         message: 'Device cannot reach the backend host (localhost points to the phone itself).',
-        hint: 'Set EXPO_PUBLIC_API_URL to your Mac LAN IP (physical phone) or http://10.0.2.2:4000/api (emulator), then restart Expo with -c.',
+        hint: 'Set API_URL in mobile/.env to your Mac LAN IP (physical phone) or http://10.0.2.2:4000/api (emulator), then restart Metro and rebuild the app.',
         code: 'HOST_UNREACHABLE',
       };
     }
