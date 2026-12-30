@@ -36,6 +36,10 @@
 	</dict>
 	<key>NSLocationWhenInUseUsageDescription</key>
 	<string></string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Allow Tractor Manager to use your microphone for Hindi, Hinglish, and English voice entry.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Allow Tractor Manager to transcribe your voice into work, farmer, and payment entries.</string>
 	<key>RCTNewArchEnabled</key>
 	<true/>
 	<key>UIApplicationSceneManifest</key>

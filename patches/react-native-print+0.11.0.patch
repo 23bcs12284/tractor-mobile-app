@@ -1,0 +1,343 @@
+diff --git a/node_modules/react-native-print/android/build.gradle b/node_modules/react-native-print/android/build.gradle
+index 34e2591..12aad5d 100755
+--- a/node_modules/react-native-print/android/build.gradle
++++ b/node_modules/react-native-print/android/build.gradle
+@@ -1,12 +1,12 @@
+ apply plugin: 'com.android.library'
+ 
+ android {
+-    buildToolsVersion = "31.0.0"
++    compileSdkVersion rootProject.hasProperty('compileSdkVersion') ? rootProject.ext.compileSdkVersion : 37
++    buildToolsVersion rootProject.hasProperty('buildToolsVersion') ? rootProject.ext.buildToolsVersion : "37.0.0"
+ 
+     defaultConfig {
+-        minSdkVersion = 21
+-        compileSdkVersion = 31
+-        targetSdkVersion 29
++        minSdkVersion = 24
++        targetSdkVersion rootProject.hasProperty('targetSdkVersion') ? rootProject.ext.targetSdkVersion : 37
+         versionCode 1
+         versionName "1.0"
+         ndk {
+diff --git a/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/results.bin b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/results.bin
+new file mode 100644
+index 0000000..7ed749e
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/results.bin
+@@ -0,0 +1 @@
++o/bundleLibRuntimeToDirDebug
+diff --git a/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$1$1$1.dex b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$1$1$1.dex
+new file mode 100644
+index 0000000..69e8fd4
+Binary files /dev/null and b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$1$1$1.dex differ
+diff --git a/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$1$1.dex b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$1$1.dex
+new file mode 100644
+index 0000000..0e4046a
+Binary files /dev/null and b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$1$1.dex differ
+diff --git a/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$1.dex b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$1.dex
+new file mode 100644
+index 0000000..8200d23
+Binary files /dev/null and b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$1.dex differ
+diff --git a/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$2$1.dex b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$2$1.dex
+new file mode 100644
+index 0000000..6819813
+Binary files /dev/null and b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$2$1.dex differ
+diff --git a/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$2.dex b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$2.dex
+new file mode 100644
+index 0000000..c237d6a
+Binary files /dev/null and b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule$2.dex differ
+diff --git a/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule.dex b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule.dex
+new file mode 100644
+index 0000000..61f623a
+Binary files /dev/null and b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintModule.dex differ
+diff --git a/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintPackage.dex b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintPackage.dex
+new file mode 100644
+index 0000000..5949900
+Binary files /dev/null and b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/christopherdro/RNPrint/RNPrintPackage.dex differ
+diff --git a/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin
+new file mode 100644
+index 0000000..74f5134
+Binary files /dev/null and b/node_modules/react-native-print/android/build/.transforms/b2fda27d7493931a6f6c061905ddf0fe/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml b/node_modules/react-native-print/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml
+new file mode 100644
+index 0000000..626e62d
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml
+@@ -0,0 +1,7 @@
++<?xml version="1.0" encoding="utf-8"?>
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    package="com.christopherdro.RNPrint" >
++
++    <uses-sdk android:minSdkVersion="24" />
++
++</manifest>
+\ No newline at end of file
+diff --git a/node_modules/react-native-print/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json b/node_modules/react-native-print/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json
+new file mode 100644
+index 0000000..0a81588
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json
+@@ -0,0 +1,18 @@
++{
++  "version": 3,
++  "artifactType": {
++    "type": "AAPT_FRIENDLY_MERGED_MANIFESTS",
++    "kind": "Directory"
++  },
++  "applicationId": "com.christopherdro.RNPrint",
++  "variantName": "debug",
++  "elements": [
++    {
++      "type": "SINGLE",
++      "filters": [],
++      "attributes": [],
++      "outputFile": "AndroidManifest.xml"
++    }
++  ],
++  "elementType": "File"
++}
+\ No newline at end of file
+diff --git a/node_modules/react-native-print/android/build/intermediates/aar_main_jar/debug/syncDebugLibJars/classes.jar b/node_modules/react-native-print/android/build/intermediates/aar_main_jar/debug/syncDebugLibJars/classes.jar
+new file mode 100644
+index 0000000..5725463
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/aar_main_jar/debug/syncDebugLibJars/classes.jar differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties b/node_modules/react-native-print/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties
+new file mode 100644
+index 0000000..b4c821b
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties
+@@ -0,0 +1,7 @@
++aarFormatVersion=1.0
++aarMetadataVersion=1.0
++minCompileSdk=37
++minCompileMinorSdk=0
++minCompileSdkExtension=0
++minAndroidGradlePluginVersion=1.0.0
++coreLibraryDesugaringEnabled=false
+diff --git a/node_modules/react-native-print/android/build/intermediates/android_res_source_set_path_map/debug/mapDebugSourceSetPaths/file-map.txt b/node_modules/react-native-print/android/build/intermediates/android_res_source_set_path_map/debug/mapDebugSourceSetPaths/file-map.txt
+new file mode 100644
+index 0000000..26ce9cc
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/android_res_source_set_path_map/debug/mapDebugSourceSetPaths/file-map.txt
+@@ -0,0 +1,9 @@
++com.christopherdro.RNPrint.react-native-print-pngs-0 /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/build/generated/res/pngs/debug
++com.christopherdro.RNPrint.react-native-print-updated_navigation_xml-1 /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/build/generated/updated_navigation_xml/debug
++com.christopherdro.RNPrint.react-native-print-mergeDebugResources-2 /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
++com.christopherdro.RNPrint.react-native-print-mergeDebugResources-3 /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
++com.christopherdro.RNPrint.react-native-print-debug-4 /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/build/intermediates/merged_res/debug/mergeDebugResources
++com.christopherdro.RNPrint.react-native-print-debug-5 /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/build/intermediates/packaged_res/debug/packageDebugResources
++com.christopherdro.RNPrint.react-native-print-debug-6 /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/debug/res
++com.christopherdro.RNPrint.react-native-print-main-7 /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/res
++gradleHome-0 /Users/prabhakarkumarjha/.gradle
+\ No newline at end of file
+diff --git a/node_modules/react-native-print/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json b/node_modules/react-native-print/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json
+new file mode 100644
+index 0000000..9e26dfe
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json
+@@ -0,0 +1 @@
++{}
+\ No newline at end of file
+diff --git a/node_modules/react-native-print/android/build/intermediates/annotations_typedef_file/debug/extractDebugAnnotations/typedefs.txt b/node_modules/react-native-print/android/build/intermediates/annotations_typedef_file/debug/extractDebugAnnotations/typedefs.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/node_modules/react-native-print/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar b/node_modules/react-native-print/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar
+new file mode 100644
+index 0000000..8bbad41
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar b/node_modules/react-native-print/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar
+new file mode 100644
+index 0000000..92c4307
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt b/node_modules/react-native-print/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/node_modules/react-native-print/android/build/intermediates/incremental/debug-mergeJavaRes/merge-state b/node_modules/react-native-print/android/build/intermediates/incremental/debug-mergeJavaRes/merge-state
+new file mode 100644
+index 0000000..1c983fc
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/incremental/debug-mergeJavaRes/merge-state differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties b/node_modules/react-native-print/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties
+new file mode 100644
+index 0000000..b36f759
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties
+@@ -0,0 +1 @@
++#Wed Dec 30 07:22:55 IST 2026
+diff --git a/node_modules/react-native-print/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml b/node_modules/react-native-print/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml
+new file mode 100644
+index 0000000..cd4664f
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="/Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="/Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"/><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"/><mergedItems/></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-print/android/build/intermediates/incremental/mergeDebugAssets/merger.xml b/node_modules/react-native-print/android/build/intermediates/incremental/mergeDebugAssets/merger.xml
+new file mode 100644
+index 0000000..0906abd
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/incremental/mergeDebugAssets/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/assets"/></dataSet><dataSet config="debug" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/debug/assets"/></dataSet></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-print/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml b/node_modules/react-native-print/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml
+new file mode 100644
+index 0000000..2ca3437
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/jniLibs"/></dataSet><dataSet config="debug" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/debug/jniLibs"/></dataSet></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$1$1$1.class b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$1$1$1.class
+new file mode 100644
+index 0000000..53963ae
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$1$1$1.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$1$1.class b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$1$1.class
+new file mode 100644
+index 0000000..bdc838e
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$1$1.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$1.class b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$1.class
+new file mode 100644
+index 0000000..cfaac7c
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$1.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$2$1.class b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$2$1.class
+new file mode 100644
+index 0000000..6a32a72
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$2$1.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$2.class b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$2.class
+new file mode 100644
+index 0000000..8619717
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule$2.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule.class b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule.class
+new file mode 100644
+index 0000000..e547468
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintModule.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintPackage.class b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintPackage.class
+new file mode 100644
+index 0000000..7e5901e
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/christopherdro/RNPrint/RNPrintPackage.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt b/node_modules/react-native-print/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt
+new file mode 100644
+index 0000000..78ac5b8
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt
+@@ -0,0 +1,2 @@
++R_DEF: Internal format may change without notice
++local
+diff --git a/node_modules/react-native-print/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt b/node_modules/react-native-print/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt
+new file mode 100644
+index 0000000..9c8a7b4
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt
+@@ -0,0 +1,9 @@
++1<?xml version="1.0" encoding="utf-8"?>
++2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++3    package="com.christopherdro.RNPrint" >
++4
++5    <uses-sdk android:minSdkVersion="24" />
++5-->INJECTED
++5-->INJECTED
++6
++7</manifest>
+diff --git a/node_modules/react-native-print/android/build/intermediates/merged_java_res/debug/mergeDebugJavaResource/feature-react-native-print.jar b/node_modules/react-native-print/android/build/intermediates/merged_java_res/debug/mergeDebugJavaResource/feature-react-native-print.jar
+new file mode 100644
+index 0000000..15cb0ec
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/merged_java_res/debug/mergeDebugJavaResource/feature-react-native-print.jar differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml b/node_modules/react-native-print/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml
+new file mode 100644
+index 0000000..626e62d
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml
+@@ -0,0 +1,7 @@
++<?xml version="1.0" encoding="utf-8"?>
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    package="com.christopherdro.RNPrint" >
++
++    <uses-sdk android:minSdkVersion="24" />
++
++</manifest>
+\ No newline at end of file
+diff --git a/node_modules/react-native-print/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json b/node_modules/react-native-print/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json
+new file mode 100644
+index 0000000..0637a08
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json
+@@ -0,0 +1 @@
++[]
+\ No newline at end of file
+diff --git a/node_modules/react-native-print/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt b/node_modules/react-native-print/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt
+new file mode 100644
+index 0000000..08f4ebe
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt
+@@ -0,0 +1 @@
++0 Warning/Error
+\ No newline at end of file
+diff --git a/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$1$1$1.class b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$1$1$1.class
+new file mode 100644
+index 0000000..53963ae
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$1$1$1.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$1$1.class b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$1$1.class
+new file mode 100644
+index 0000000..bdc838e
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$1$1.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$1.class b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$1.class
+new file mode 100644
+index 0000000..cfaac7c
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$1.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$2$1.class b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$2$1.class
+new file mode 100644
+index 0000000..6a32a72
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$2$1.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$2.class b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$2.class
+new file mode 100644
+index 0000000..8619717
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule$2.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule.class b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule.class
+new file mode 100644
+index 0000000..e547468
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintModule.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintPackage.class b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintPackage.class
+new file mode 100644
+index 0000000..7e5901e
+Binary files /dev/null and b/node_modules/react-native-print/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/christopherdro/RNPrint/RNPrintPackage.class differ
+diff --git a/node_modules/react-native-print/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt b/node_modules/react-native-print/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
+new file mode 100644
+index 0000000..69942cd
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
+@@ -0,0 +1 @@
++com.christopherdro.RNPrint
+diff --git a/node_modules/react-native-print/android/build/outputs/aar/react-native-print-debug.aar b/node_modules/react-native-print/android/build/outputs/aar/react-native-print-debug.aar
+new file mode 100644
+index 0000000..5b55077
+Binary files /dev/null and b/node_modules/react-native-print/android/build/outputs/aar/react-native-print-debug.aar differ
+diff --git a/node_modules/react-native-print/android/build/outputs/logs/manifest-merger-debug-report.txt b/node_modules/react-native-print/android/build/outputs/logs/manifest-merger-debug-report.txt
+new file mode 100644
+index 0000000..2b58b96
+--- /dev/null
++++ b/node_modules/react-native-print/android/build/outputs/logs/manifest-merger-debug-report.txt
+@@ -0,0 +1,17 @@
++-- Merging decision tree log ---
++manifest
++ADDED from /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/AndroidManifest.xml:1:1-4:12
++INJECTED from /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/AndroidManifest.xml:1:1-4:12
++	package
++		ADDED from /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/AndroidManifest.xml:2:11-47
++		INJECTED from /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/AndroidManifest.xml
++	xmlns:android
++		ADDED from /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/AndroidManifest.xml:1:11-69
++uses-sdk
++INJECTED from /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
++INJECTED from /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/AndroidManifest.xml
++INJECTED from /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/AndroidManifest.xml
++	android:targetSdkVersion
++		INJECTED from /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/AndroidManifest.xml
++	android:minSdkVersion
++		INJECTED from /Users/prabhakarkumarjha/Desktop/tractor-mobile-app/node_modules/react-native-print/android/src/main/AndroidManifest.xml
+diff --git a/node_modules/react-native-print/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin b/node_modules/react-native-print/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin
+new file mode 100644
+index 0000000..be86027
+Binary files /dev/null and b/node_modules/react-native-print/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin differ

@@ -19,3 +19,18 @@ buildscript {
 }
 
 apply plugin: "com.facebook.react.rootproject"
+
+subprojects {
+    project.plugins.withId("com.android.library") {
+        if (project.android.namespace == null) {
+            def manifestFile = file("${project.projectDir}/src/main/AndroidManifest.xml")
+            if (manifestFile.exists()) {
+                def manifest = new groovy.xml.XmlSlurper().parse(manifestFile)
+                def pkg = manifest.@package.text()
+                if (pkg) {
+                    project.android.namespace = pkg
+                }
+            }
+        }
+    }
+}
